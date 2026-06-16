@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Color palette */
+:root {
+  --cream: #f7f1de; /* background */
+  --olive: #b0ba99; /* borders / muted accents */
+  --bark: #9d6638; /* primary / buttons */
+  --espresso: #4e220f; /* headings / strong text */
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-olive: var(--olive);
+  --color-bark: var(--bark);
+  --color-espresso: var(--espresso);
+}
+
+html,
+body {
+  background-color: var(--cream);
+  color: var(--espresso);
+  -webkit-font-smoothing: antialiased;
+}
